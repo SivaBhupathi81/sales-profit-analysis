@@ -44,8 +44,12 @@ This project focuses on analyzing business sales and profitability using Power B
 - **Monthly Sales Trends:** Sales fluctuate throughout the year, with May showing the highest sales peak.
 
 - **Product-Level Analysis:** The Laptop product details page shows 32.63M in sales, 6.55M in profit, 545 units sold, and 120 orders.
+- 
 
 - **Profit Margin:** The overall profit margin is 21.89%, while the Laptop product has a profit margin of 20.06%.
+- 
+  **Tools:**
+   Power BI | Power Query | DAX
 
 ## Project Files
 
@@ -65,5 +69,4 @@ This project focuses on analyzing business sales and profitability using Power B
 
 This Power BI dashboard helps analyze business performance by providing insights into sales, profitability, product performance, and regional trends. It supports data-driven decision-making through interactive visualizations.
 
----
-**Tools:** Power BI | Power Query | DAX
+
